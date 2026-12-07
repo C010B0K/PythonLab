@@ -1,0 +1,15 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Настройки редактора
+.vscode/
+.idea/
+
+# Системный мусор
+.DS_Store
